@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ===== صفحة تسجيل الدخول ===== 
+     نموذج تسجيل الدخول للمستخدمين المسجلين
+     يتم التحقق من بيانات البريد الإلكتروني وكلمة المرور وإعادة توجيه المستخدم 
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Smart Digital Governance Platform</h1>
+
+    <div class="main">
+        <h2>Login</h2>
+        <form id="login-form">
+            <input class="user" type="email" id="email" name="email" placeholder="Email" required><br><br>
+            <input class="pass" type="password" id="password" name="password" placeholder="Password" required><br><br>
+            <button class="submit" type="submit">Login</button>
+            <a href="../sign/index.html">Don't have an account? Register</a>
+        </form>
+    </div>
+
+    <script src="../common.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

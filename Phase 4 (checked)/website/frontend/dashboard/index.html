@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ===== لوحة تحكم المستخدم ===== 
+     عرض الرسوم البيانية لاستهلاك الكهرباء (يومي، شهري، سنوي)
+     تعيين أهداف الاستهلاك وإدخال قراءات العدادات وإدارة الأجهزة والتوصيات 
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Digital Governance Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Digital Governance Platform</h1>
+        <nav>
+            <button onclick="window.location.href='../index.html'" class="nav-btn">Home</button>
+            <button onclick="window.location.href='index.html'" class="nav-btn">Dashboard</button>
+        </nav>
+        <a href="../settings/index.html">Account Name</a>
+    </header>
+
+    <div class="charts">
+        <div class="yearly">
+            <h2>Yearly Overview</h2>
+            <div class="chart">
+                <div class="chart-row chart-header">
+                    <span>Year</span>
+                    <span>Consumption</span>
+                </div>
+                <output class="chart-row" data-year="2026">
+                    <span>2026</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-year="2025">
+                    <span>2025</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-year="2024">
+                    <span>2024</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-year="2023">
+                    <span>2023</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-year="2022">
+                    <span>2022</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-year="2021">
+                    <span>2021</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+            </div>
+            <button class="download-btn">Download</button>
+        </div>
+
+        <div class="monthly">
+            <h2>Monthly Overview</h2>
+            <div class="chart">
+                <div class="chart-row chart-header">
+                    <span>Month</span>
+                    <span>Consumption</span>
+                </div>
+                <output class="chart-row" data-month="january">
+                    <span>January</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-month="february">
+                    <span>February</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-month="march">
+                    <span>March</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-month="april">
+                    <span>April</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-month="may">
+                    <span>May</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-month="june">
+                    <span>June</span>
+                    <span class="consumption-value">    0 kWh</span>
+                </output>
+            </div>
+            <button class="download-btn">Download</button>
+        </div>
+
+        <div class="daily">
+            <h2>Daily Overview</h2>
+            <div class="chart">
+                <div class="chart-row chart-header">
+                    <span>Day</span>
+                    <span>Consumption</span>
+                </div>
+                <output class="chart-row" data-day="today">
+                    <span>Today</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-day="yesterday">
+                    <span>Yesterday</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-day="last-week">
+                    <span>Last Week</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-day="two-weeks-ago">
+                    <span>Two Weeks Ago</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-day="last-month">
+                    <span>Last Month</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+                <output class="chart-row" data-day="two-months-ago">
+                    <span>Two months ago</span>
+                    <span class="consumption-value">0 kWh</span>
+                </output>
+            </div>
+            <button class="download-btn">Download</button>
+        </div>
+
+        <div class="input-container">
+            <div class="left">
+                <h2>Consumption input</h2>
+                <input id="counter-reading" type="text" placeholder="Counter reading">
+                <input id="reading-date" type="date" placeholder="Date">
+                <button class="submit-btn" id="analyze-btn">Analyze</button>
+            </div>
+            <div class="right">
+                <h2>Devices</h2>
+                <input id="device-name" type="text" placeholder="Device">
+                <input id="device-hours" type="number" min="1" max="25" value="1">
+                <button class="submit-btn" id="add-device-btn">Add</button>
+                <output id="device-output">
+                </output>
+            </div>
+        </div>
+
+        <div class="saving-container">
+            <div class="save-goal">
+                <h2>Set Saving Goal</h2>
+                <input id="save-goal" type="number" min="1" max="100" value="10">
+                <button class="submit-btn" id="set-goal-btn">Set Goal</button>
+                <output id="goal-output">
+                    <p>Current Goal: 0 kWh</p>
+                </output>
+            </div>
+
+            <div class="saved">
+                <h2>Saved Energy</h2>
+                <output id="saved-output">70%</output>
+                <p>from your goal</p>
+            </div>
+        </div>
+
+        <div class="tips">
+            <div class="alerts">
+                <h2>Alerts</h2>
+                <output id="alerts-output">
+                    <li>Your energy is 30% more than yesterday</li>
+                </output>
+            </div>
+
+            <div class="recommendations">
+                <h2>Recommendations</h2>
+                <ul id="recommendations-list">
+                    <li>Consider using energy-efficient appliances.</li>
+                    <li>Turn off lights when not in use.</li>
+                    <li>Use a programmable thermostat to reduce heating and cooling costs.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="../common.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

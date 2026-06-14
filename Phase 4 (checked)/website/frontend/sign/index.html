@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ===== صفحة التسجيل/الاشتراك ===== 
+     نموذج إنشاء حساب جديد مع خيارات اختيار نوع الحساب (فرد، شركة، مصنع)
+     يطلب بيانات المستخدم والعنوان والموقع والحكومة والمنطقة ورقم المبنى 
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Smart Digital Governance Platform</h1>
+
+    <div class="main">
+        <h2>Register</h2>
+        <form id="register-form">
+            <div class="inputs">
+                <div class="input-pair">
+                    <input class="user" type="text" id="username" name="username" placeholder="Username" required>
+                    <input class="email" type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-pair">
+                    <input class="pass" type="password" id="password" name="password" placeholder="Password" required>
+                    <input class="pass" type="password" id="confirm_password" name="confirm_password" placeholder="Confirm Password" required>
+                </div>
+
+                <div class="input-pair">
+                    <input class="goverment" type="text" id="government" name="government" placeholder="Government">
+                    <input class="location" type="text" id="location" name="location" placeholder="Location">
+                </div>
+
+                <div class="input-pair">
+                    <input class="area" type="text" id="area" name="area" placeholder="Area">
+                    <input class="building-no" type="text" id="building_no" name="building_no" placeholder="Building Number">
+                </div>
+            </div>
+
+            <label>Select account type:</label>
+            <button class="account-type selected" type="button" data-role="individual">User</button>
+            <button class="account-type" type="button" data-role="company">Company</button>
+            <button class="account-type" type="button" data-role="factory">Factory</button>
+
+            <button class="submit" type="submit">Register</button>
+            <a href="../login/index.html">Already have an account? Login</a>
+        </form>
+    </div>
+
+    <script src="../common.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+/**
+ * ============================================
+ * الإعدادات الأساسية لصفحة تسجيل الدخول
+ * ============================================
+ */
+
+body {
+    background-color: #87B5EE;
+    margin: 0;
+}
+
+
+/**
+ * ============================================
+ * العنوان الرئيسي
+ * ============================================
+ */
+
+h1 {
+    color: #1D63DC;
+    width: 200px;
+    margin: 20px;
+}
+
+
+/**
+ * ============================================
+ * صندوق النموذج الرئيسي
+ * ============================================
+ */
+
+.main {
+    background-color: #A5C9FF;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 50px auto;
+    text-align: center;
+}
+
+
+/**
+ * ============================================
+ * عنوان النموذج
+ * ============================================
+ */
+
+h2 {
+    color: #ffffff;
+    font-size: 64px;
+    margin-bottom: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+/**
+ * ============================================
+ * حقول الإدخال
+ * ============================================
+ */
+
+.user,
+.pass {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 0;
+    border-radius: 20px;
+    font-size: 16px;
+    height: 25px;
+}
+
+
+/**
+ * ============================================
+ * زر الإرسال
+ * ============================================
+ */
+
+.submit {
+    width: 65%;
+    padding: 10px;
+    background-color: #1D63DC;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #0B3D91;
+}
+
+a {
+    display: block;
+    margin-top: 20px;
+    color: #1D63DC;
+    text-decoration: none;
+}
+
+button,
+input[type="button"],
+input[type="submit"],
+.submit,
+.account-type,
+.nav-btn {
+    transition: transform 0.22s ease, background-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+}
+
+.submit:hover,
+button:hover,
+.account-type:hover,
+a:hover {
+    transform: translateY(-2px);
+    color: #e2efff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    box-shadow: inset 0 2px 16px rgba(0,0,0,0.08);
+}
+
+.main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.12);
+}

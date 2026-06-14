@@ -1,0 +1,222 @@
+/**
+ * ============================================
+ * الإعدادات الأساسية لصفحة الإعدادات
+ * ============================================
+ */
+
+body {
+    background: linear-gradient(180deg, #DFF4FF 0%, #A5C9FF 100%);
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #F6FDFF;
+}
+
+
+/**
+ * ============================================
+ * رأس الصفحة
+ * ============================================
+ */
+
+header {
+    background: #4580E6;
+    width: 100%;
+    height: 8vh;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/**
+ * ============================================
+ * زر الإغلاق
+ * ============================================
+ */
+
+.close {
+    position: absolute;
+    top: 5px;
+    left: 11px;
+    font-weight: bold;
+    font-size: 40px;
+    color: #000000;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+}
+
+
+/**
+ * ============================================
+ * صندوق النموذج الرئيسي
+ * ============================================
+ */
+
+.main {
+    background-color: #99C6FF;
+    width: min(96%, 920px);
+    margin: 20px auto 32px;
+    border-radius: 28px;
+    padding: 32px 34px;
+    box-shadow: 0 30px 70px rgba(15, 71, 161, 0.18);
+}
+
+.main h2 {
+    margin: 0 0 24px;
+    color: #000000;
+    font-size: 30px;
+    text-align: left;
+}
+
+
+/**
+ * ============================================
+ * شبكة النموذج
+ * ============================================
+ */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 24px;
+    align-items: start;
+}
+
+
+/**
+ * ============================================
+ * عناصر الحقول
+ * ============================================
+ */
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field label {
+    font-size: 16px;
+    color: #464646;
+    text-align: left;
+    font-weight: 700;
+}
+
+.field input {
+    width: 90%;
+    min-height: 44px;
+    border-radius: 16px;
+    border: none;
+    padding: 0 18px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #ffffff;
+    box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/**
+ * ============================================
+ * زر الحفظ
+ * ============================================
+ */
+
+.save-btn {
+    grid-column: 2 / 3;
+    justify-self: end;
+    align-self: end;
+    width: 160px;
+    padding: 14px 24px;
+    border-radius: 24px;
+    border: none;
+    background-color: #1D63DC;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.save-btn:hover {
+    background-color: #0E4BB0;
+    transform: translateY(-2px);
+}
+
+.save-btn:active {
+    transform: translateY(0);
+}
+
+
+/**
+ * ============================================
+ * الرسوم المتحركة والانتقالات
+ * ============================================
+ */
+
+@keyframes fadeInCard {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button,
+input[type="button"],
+input[type="submit"],
+.save-btn,
+.nav-btn,
+.account-type,
+.submit {
+    transition: transform 0.22s ease, background-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.save-btn:hover,
+.nav-btn:hover,
+.submit:hover,
+.account-type:hover {
+    transform: translateY(-2px);
+}
+
+a:hover {
+    color: #e2efff;
+    transform: scale(1.02);
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    box-shadow: inset 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+.main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+
+/**
+ * ============================================
+ * الشاشات الصغيرة (Responsive)
+ * ============================================
+ */
+
+@media (max-width: 720px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .save-btn {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+}
+

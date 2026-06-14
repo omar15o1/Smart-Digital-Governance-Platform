@@ -1,0 +1,161 @@
+    /**
+ * ============================================
+ * الإعدادات الأساسية لصفحة التسجيل
+ * ============================================
+ */
+
+body {
+    background-color: #87B5EE;
+    margin: 0;
+}
+
+
+/**
+ * ============================================
+ * العنوان الرئيسي
+ * ============================================
+ */
+
+h1 {
+    color: #1D63DC;
+    width: 300px;
+    margin: 20px;
+}
+
+
+/**
+ * ============================================
+ * عنوان النموذج
+ * ============================================
+ */
+
+h2 {
+    color: #ffffff;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px auto;
+    text-align: center;
+}
+
+
+/**
+ * ============================================
+ * صندوق النموذج الرئيسي
+ * ============================================
+ */
+
+.main {
+    background-color: #A5C9FF;
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 50px auto;
+    text-align: center;
+}
+
+
+/**
+ * ============================================
+ * تنسيق حقول الإدخال
+ * ============================================
+ */
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+}
+
+.input-pair {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+
+/**
+ * ============================================
+ * عناصر الإدخال
+ * ============================================
+ */
+
+.user,
+.pass,
+.email,
+.location,
+.area,
+.building-no,
+.goverment {
+    width: 250px;
+    padding: 10px;
+    border: 0;
+    border-radius: 20px;
+    font-size: 16px;
+    height: 25px;
+    font-weight: bold;
+    margin: 8px;
+}
+
+
+/**
+ * ============================================
+ * أزرار نوع الحساب
+ * ============================================
+ */
+
+.account-type {
+    width: 80px;
+    padding: 4px;
+    background-color: #0050D9;
+    border: 0;
+    color: white;
+    border-radius: 20px;
+    font-size: 16px;
+    height: 25px;
+    margin: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.account-type:active,
+.account-type:focus {
+    background-color: #0d4dbd;
+}
+
+
+/**
+ * ============================================
+ * زر الإرسال
+ * ============================================
+ */
+
+.submit {
+    width: 35%;
+    padding: 5px;
+    background-color: #1D63DC;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 26px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit:hover {
+    background-color: #0B3D91;
+}
+
+
+/**
+ * ============================================
+ * الرابط إلى صفحة تسجيل الدخول
+ * ============================================
+ */
+
+a {
+    display: block;
+    margin-top: 20px;
+    color: #1D63DC;
+    text-decoration: none;
+}

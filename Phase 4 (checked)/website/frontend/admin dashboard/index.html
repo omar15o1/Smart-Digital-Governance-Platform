@@ -1,0 +1,78 @@
+    <!DOCTYPE html>
+    <html lang=\"en\">
+    <!-- ===== لوحة تحكم المسؤول ===== 
+         عرض معلومات المستخدمين وإدارة ملفاتهم الشخصية
+         عرض استهلاكهم للكهرباء والتوصيات الموصى بها وإرسال نصائح توفير الطاقة 
+    -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Smart Digital Governance Platform</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Smart Digital Governance Platform</h1>
+            <a href="../settings/index.html">Account Name</a>
+        </header>
+
+        <h2>Users overview</h2>
+
+        <div class="user-cards-container" id="user-cards-container">
+
+
+            <div class="user-card" id="mainUserCard">
+                <nav class="user-card-nav">
+                    <div style="display: flex; flex-direction: column; align-items: flex-start;">
+                        <h3 id="user-name" style="margin-bottom: 5px;">Eleanor Parker</h3>
+                        <h4 id="user-address" style="margin: 0; font-weight: normal; font-size: 14px;">45 Green Valley, Austin, TX</h4>
+                    </div>
+                    <div style="display: flex; gap: 12px;">
+                        <button id="manage-user" class="manage-btn">Manage</button>
+                        <button id="exit-user" class="exit-btn">Exit</button>
+                    </div>
+                </nav>
+
+                <div class="user-card-aliganment" id="detailsSection">
+                    <div class="user-card-content">
+                        <div class="user-card-item">
+                            <p><strong>Consumption:</strong></p>
+                            <p id="user-consumption">342 kWh</p>
+                        </div>
+                        <div class="user-card-item">
+                            <p><strong>This month Consumption:</strong></p>
+                            <p id="user-consumption-this-month">87 kWh</p>
+                        </div>
+                        <div class="user-card-item">
+                            <p><strong>This year Consumption:</strong></p>
+                            <p id="user-consumption-this-year">1840 kWh</p>
+                        </div>
+                        <div class="user-card-item">
+                            <p><strong>Saving:</strong></p>
+                            <p id="user-consumption-last-month">12.5%</p>
+                        </div>
+                    </div>
+                        
+                    <div id="recommendation" class="recommendation">
+                        <h3>Recommendation</h3>
+                        <textarea id="myTextarea" maxlength="100" placeholder="Write energy saving tips..."></textarea>
+                        <span id="charCounter">100/100</span>
+                        <button class="send" id="send-recommendation">Send</button>
+                        
+                        <div id="recommendationList" style="margin-top: 16px;">
+                            
+                            <div class="recommendation-item" data-rec-id="rec1">
+                                <p>Install smart plugs for home office devices.</p>
+                                <button class="delete-rec-btn" data-delete-id="rec1">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <script src="../common.js"></script>
+        <script src="script.js"></script>
+    </body>
+    </html>

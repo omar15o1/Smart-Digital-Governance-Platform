@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ===== صفحة إعدادات حساب المستخدم ===== 
+     نموذج تعديل بيانات المستخدم الشخصية (الاسم، البريد، الموقع، المنطقة، كلمة المرور، إلخ)
+     يسمح بحفظ التغييرات وتحديث الملف الشخصي 
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button onclick="window.history.go(-1)" class="close">X</button>
+    </header>
+
+    <div class="main">
+        <h2>User account setting</h2>
+        <div class="form-grid">
+            <div class="field">
+                <label for="username">Username</label>
+                <input class="username" type="text" id="username" name="username" value="">
+            </div>
+            <div class="field">
+                <label for="location">Location</label>
+                <input class="location" type="text" id="location" name="location" value="">
+            </div>
+            <div class="field">
+                <label for="email">E-mail</label>
+                <input class="email" type="email" id="email" name="email" value="">
+            </div>
+            <div class="field">
+                <label for="area">Area</label>
+                <input class="area" type="text" id="area" name="area" value="">
+            </div>
+            <div class="field">
+                <label for="password">Password</label>
+                <input class="password" type="password" id="password" name="password" value="">
+            </div>
+            <div class="field">
+                <label for="building-number">Building number</label>
+                <input class="building-number" type="text" id="building-number" name="building-number" value="">
+            </div>
+            <div class="field full-width">
+                <label for="government">Government</label>
+                <input class="government" type="text" id="government" name="government" value="">
+            </div>
+            <button class="save-btn" type="button">Save</button>
+        </div>
+    </div>
+
+    <script src="../common.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
